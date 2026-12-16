@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\entities\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\migrations\\20251212030630_peopletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\migrations\\20251212030630_peopletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|c:\\users\\danie\\desktop\\programacion\\.net\\apiminimalinventario\\apiminimalinventario\\apiminimalinventario.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7655B0CD-F8C3-4802-AA3A-47E2862DF2B5}|ApiMinimalInventario\\ApiMinimalInventario.csproj|solutionrelative:apiminimalinventario\\apiminimalinventario.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApiMinimalInventario\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T03:10:08.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251212030630_PeopleTable.cs",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Migrations\\20251212030630_PeopleTable.cs",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\Migrations\\20251212030630_PeopleTable.cs",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Migrations\\20251212030630_PeopleTable.cs",
+              "RelativeToolTip": "ApiMinimalInventario\\Migrations\\20251212030630_PeopleTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T03:06:31.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Entities\\Person.cs",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\Entities\\Person.cs",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Entities\\Person.cs",
+              "RelativeToolTip": "ApiMinimalInventario\\Entities\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:55:09.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Program.cs",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\Program.cs",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Program.cs",
+              "RelativeToolTip": "ApiMinimalInventario\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAiwEMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:52:57.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\appsettings.json",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\appsettings.json",
+              "RelativeToolTip": "ApiMinimalInventario\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T02:47:53.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\appsettings.Development.json",
+              "RelativeToolTip": "ApiMinimalInventario\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T02:47:50.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Contexts\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\Contexts\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\Contexts\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ApiMinimalInventario\\Contexts\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T02:37:20.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiMinimalInventario.csproj",
+              "DocumentMoniker": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\ApiMinimalInventario.csproj",
+              "RelativeDocumentMoniker": "ApiMinimalInventario\\ApiMinimalInventario.csproj",
+              "ToolTip": "C:\\Users\\Danie\\Desktop\\PROGRAMACION\\.NET\\ApiMinimalInventario\\ApiMinimalInventario\\ApiMinimalInventario.csproj",
+              "RelativeToolTip": "ApiMinimalInventario\\ApiMinimalInventario.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-12T02:29:42.445Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
